@@ -36,7 +36,7 @@ Missing Paper? You still get the token spec and preview. Missing a browser? Visu
 
 ## Requirements and QA
 
-See [docs/GUIDE.md](./docs/GUIDE.md) for the exact toolchain used, the minimum setup, install commands, the full process and the QA protocol that produces evidence-backed results.
+See [docs/SETUP.md](./docs/SETUP.md) for what to install, one by one, and why; and [docs/GUIDE.md](./docs/GUIDE.md) for the exact toolchain used, the minimum setup, install commands, the full process and the QA protocol that produces evidence-backed results.
 
 ## Example prompts
 
