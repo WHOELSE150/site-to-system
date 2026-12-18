@@ -1,6 +1,6 @@
 # Guide: tools, requirements and QA
 
-Everything actually used to build the ScreenKits reconstruction, in the order it was used, plus the minimum setup and the QA protocol. Read this if you want results you can defend, not just a page that renders.
+Everything actually used to build the ScreenKits reconstruction, in the order it was used, plus the minimum setup and the QA protocol. Read this if you want results you can defend, not just a page that renders. For what to install, one by one, see [SETUP.md](./SETUP.md).
 
 ## 1. Toolchain actually used
 
