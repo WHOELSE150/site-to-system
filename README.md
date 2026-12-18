@@ -34,6 +34,10 @@ Missing Paper? You still get the token spec and preview. Missing a browser? Visu
 5. **Compare and correct** at 1440 and 390, light and dark, section by section.
 6. **Deliver** links, launch command, measured values, verdicts and substitutions.
 
+## Requirements and QA
+
+See [docs/GUIDE.md](./docs/GUIDE.md) for the exact toolchain used, the minimum setup, install commands, the full process and the QA protocol that produces evidence-backed results.
+
 ## Example prompts
 
 > Use site-to-system on https://example.com. New Paper file. Clone the homepage, then build the animated preview. Both themes.
