@@ -22,7 +22,13 @@ Why the process needs it: the skill workflow is executed by an agent. Without an
 
 ## 2. Skills
 
-Each skill is a folder with a SKILL.md. Copy the folder into your agent's skills directory; the command is in the Install section of the README.
+Each skill is a folder with a SKILL.md. Copy the folder into your agent's skills directory:
+
+```powershell
+$dest = Join-Path $HOME ".agents/skills"
+New-Item -ItemType Directory -Force -Path $dest | Out-Null
+Copy-Item "./<skill-folder>" $dest -Recurse -Force
+```
 
 Skill table:
 

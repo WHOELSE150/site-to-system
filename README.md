@@ -2,6 +2,11 @@
 
 Turn a live website into an exact, editable **Paper design system + homepage clone**, then into a **runnable animated HTML/CSS/JS preview**, with screenshot-backed fidelity checks.
 
+## Documentation
+
+- [docs/SETUP.md](./docs/SETUP.md) - what to install, one by one, and why
+- [docs/GUIDE.md](./docs/GUIDE.md) - the toolchain used, the process and the QA protocol
+
 ## Use case
 
 You like how a site looks and want to build with its system, not guess at it. This skill measures the real page, extracts its tokens and components, rebuilds the homepage as native Paper layers, writes a matching preview, and compares both against the captured reference.
